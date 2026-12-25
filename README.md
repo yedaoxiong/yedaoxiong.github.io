@@ -1,6 +1,6 @@
 # yedaoxiong.github.io
 
-MiniCheck、MiniBook、MiniTodo 与 MiniDays 的公开产品、隐私政策及支持页面。
+MiniCheck、MiniBook、MiniTodo、MiniDays 与 UniWord 的公开产品、隐私政策及支持页面。
 
 - 应用首页：<https://yedaoxiong.github.io/>
 - MiniCheck 隐私政策：<https://yedaoxiong.github.io/minicheck/privacy/>
@@ -21,3 +21,11 @@ MiniCheck、MiniBook、MiniTodo 与 MiniDays 的公开产品、隐私政策及�
 - MiniDays Support (English)：<https://yedaoxiong.github.io/minidays/support/en/>
 - MiniDays 隱私權政策（繁體中文）：<https://yedaoxiong.github.io/minidays/privacy/zh-hant/>
 - MiniDays 支援與意見回饋（繁體中文）：<https://yedaoxiong.github.io/minidays/support/zh-hant/>
+- UniWord 隐私政策：<https://yedaoxiong.github.io/uniword/privacy/>
+- UniWord 支持与反馈：<https://yedaoxiong.github.io/uniword/support/>
+- UniWord Privacy Policy (English)：<https://yedaoxiong.github.io/uniword/privacy/en/>
+- UniWord Support (English)：<https://yedaoxiong.github.io/uniword/support/en/>
+- UniWord 隱私權政策（繁體中文）：<https://yedaoxiong.github.io/uniword/privacy/zh-hant/>
+- UniWord 支援與意見回饋（繁體中文）：<https://yedaoxiong.github.io/uniword/support/zh-hant/>
+- UniWord プライバシーポリシー（日本語）：<https://yedaoxiong.github.io/uniword/privacy/ja/>
+- UniWord サポートとご意見（日本語）：<https://yedaoxiong.github.io/uniword/support/ja/>

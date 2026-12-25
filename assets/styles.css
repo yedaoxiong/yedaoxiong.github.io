@@ -167,6 +167,12 @@ nav a[aria-current="page"] {
     var(--surface);
 }
 
+.product-card.uniword-card {
+  background:
+    radial-gradient(circle at 100% 0%, rgba(76, 154, 214, 0.18), transparent 18rem),
+    var(--surface);
+}
+
 .product-heading {
   display: flex;
   align-items: center;
@@ -507,6 +513,7 @@ footer {
 
 .footer-links {
   display: flex;
+  flex-wrap: wrap;
   gap: 18px;
 }
 
