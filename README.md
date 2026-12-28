@@ -21,6 +21,11 @@ MiniCheck、MiniBook、MiniTodo、MiniDays 与 UniWord 的公开产品、隐私�
 - MiniDays Support (English)：<https://yedaoxiong.github.io/minidays/support/en/>
 - MiniDays 隱私權政策（繁體中文）：<https://yedaoxiong.github.io/minidays/privacy/zh-hant/>
 - MiniDays 支援與意見回饋（繁體中文）：<https://yedaoxiong.github.io/minidays/support/zh-hant/>
+- UniWord 产品主页（简体中文）：<https://yedaoxiong.github.io/uniword/>
+- UniWord 產品首頁（繁體中文）：<https://yedaoxiong.github.io/uniword/zh-hant/>
+- UniWord Product Overview (English)：<https://yedaoxiong.github.io/uniword/en/>
+- UniWord 製品ホーム（日本語）：<https://yedaoxiong.github.io/uniword/ja/>
+- UniWord App Store 下载：<https://apps.apple.com/app/id6757842806>
 - UniWord 隐私政策：<https://yedaoxiong.github.io/uniword/privacy/>
 - UniWord 支持与反馈：<https://yedaoxiong.github.io/uniword/support/>
 - UniWord Privacy Policy (English)：<https://yedaoxiong.github.io/uniword/privacy/en/>
