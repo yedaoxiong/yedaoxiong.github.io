@@ -3,11 +3,6 @@
 MiniCheck、MiniBook、MiniTodo、MiniDays 与 UniWord 的公开产品、隐私政策及支持页面。
 
 - 应用首页：<https://yedaoxiong.github.io/>
-- MiniCheck 产品主页（简体中文）：<https://yedaoxiong.github.io/minicheck/>
-- MiniCheck 產品首頁（繁體中文）：<https://yedaoxiong.github.io/minicheck/zh-hant/>
-- MiniCheck Product Overview (English)：<https://yedaoxiong.github.io/minicheck/en/>
-- MiniCheck 製品ホーム（日本語）：<https://yedaoxiong.github.io/minicheck/ja/>
-- MiniCheck App Store 下载：<https://apps.apple.com/cn/app/minicheck/id6806151832>
 - MiniCheck 隐私政策：<https://yedaoxiong.github.io/minicheck/privacy/>
 - MiniCheck 支持与反馈：<https://yedaoxiong.github.io/minicheck/support/>
 - MiniCheck Privacy Policy (English)：<https://yedaoxiong.github.io/minicheck/privacy/en/>
@@ -31,6 +26,7 @@ MiniCheck、MiniBook、MiniTodo、MiniDays 与 UniWord 的公开产品、隐私�
 - UniWord Product Overview (English)：<https://yedaoxiong.github.io/uniword/en/>
 - UniWord 製品ホーム（日本語）：<https://yedaoxiong.github.io/uniword/ja/>
 - UniWord App Store 下载：<https://apps.apple.com/app/id6757842806>
+- UniWord Android APK 下载（GitHub Release）：<https://github.com/yedaoxiong/yedaoxiong.github.io/releases/tag/uniword-v2.0.0>
 - UniWord 隐私政策：<https://yedaoxiong.github.io/uniword/privacy/>
 - UniWord 支持与反馈：<https://yedaoxiong.github.io/uniword/support/>
 - UniWord Privacy Policy (English)：<https://yedaoxiong.github.io/uniword/privacy/en/>
